@@ -7,4 +7,4 @@ for (const name of existsSync(INPUT) ? readdirSync(INPUT).sort() : []) {
 }
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-import { join, dirname, basename, resolve } from 'node:path'
+import { join, dirname, basename, resolve } from 'node:path';
