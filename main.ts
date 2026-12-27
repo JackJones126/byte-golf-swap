@@ -1,10 +1,10 @@
 //
 
-const INPUT = process.env.INPUT_DIR ?? '/input';
+const INPUT = process.env.INPUT_DIR ?? "/input"
 for (const name of existsSync(INPUT) ? readdirSync(INPUT).sort() : []) {
   const path = resolve(join(INPUT, name))
-    writeFileSync(path.replace(/in/ug,'out'), readFileSync(path, 'utf8').replace(/([^\n])([^\n])/ug,'$2$1'));
+    writeFileSync(path.replace(/in/ug, "out"), readFileSync(path, "utf8").replace(/(.)(.)/ug, "$2$1"));
 }
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
-import { join, dirname, basename, resolve } from 'node:path';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from "node:fs";
+import { join, dirname, basename, resolve } from "node:path"
